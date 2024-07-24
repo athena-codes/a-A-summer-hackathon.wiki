@@ -98,17 +98,17 @@ On the Concepts page, I should be able to:
   * Description
 * See the concepts I've yet to unlock (grayed out)
 * Click on the first concept and any eligible concepts
-* Get redirected to the Topics page
+* Get redirected to the Topics page when I click on an unlocked concept
 
 ***
 
 ### Topics:
 
 On the Topics page, I should be able to:
-* See "Select a Topic"
+* See "Select a [Concept] Topic"
 * See a progress bar(?) that tells me how close I am to:
   * Unlocking the next concept
-* Click and choose any topic to go over:
+* See only the topics in the current concept:
   * **Beginner:**
     * **Basic Vocabulary**
       * **Common Nouns:** Everyday objects (e.g., house, car, book)
@@ -204,12 +204,31 @@ On the Topics page, I should be able to:
       * **Advanced Social Interactions:** Networking, formal and informal contexts.
       * **Professional Communication:** Writing CVs, cover letters, professional emails.
       * **Public Speaking:** Techniques, speech preparation, and delivery.
+* See the following for each concept:
+  * Name
+  * Description
+* Click on any of the topics
+* Get redirected to the Topic Deck when I click on a topic
 ***
 
-### Topics Flashcards:
+### Topic Deck:
 
-On the Topics page, I should be able to:
-* 
+For each topic deck, I should be able to:
+* See "[Topic] Deck"
+* See a progress bar(?) that tells me how close I am to:
+  * Passing this topic (by answering at least 80% of the questions correctly)
+* Go through a deck of 10 flashcards with each displaying an AI-generated question within the topic
+* See options to choose an answer
+* See the flashcard turn over, telling me whether my answer was correct
+* See the following if I chose the correct answer:
+  * A checkmark telling me I was correct
+  * The card goes to a separate "correct" deck (I won't see this card again unless I want to re-review)
+* See the following if I chose the wrong answer:
+  * An X telling me I was incorrect
+  * The card goes to the back of the deck so that I have to answer it again until I get it correct
+* See the option to review if I've already passed this topic, which goes through the same flow as the above
+* See a badge of some sort when I pass the topic (80% is passing)
+* See the option to click "More" once I pass, which will generate additional questions for me to practice if I choose to
 
 ***
 
