@@ -32,7 +32,7 @@ As a logged-in user, I should be able to:
   * Log Out
 * See my current progress
 * Page where I left off in my last study session
-* Review previous passed concepts
+* Review previously passed concepts
 
 ***
 
@@ -96,3 +96,11 @@ For each concept, I should be able to:
 * If I answer the question correctly, the card appears to turn over and XYZ
 * To pass the concept, I must XYZ
 * Once I pass the concept, XYZ happens
+
+### Topics
+
+***
+### NOTES
+* For topics, I would pass each topic if I get at least 80% of the cards/questions right
+* For concepts, once I am proficient in 80% of the topics, my user progress goes up and I can unlock more concepts -- I can only see concepts I've unlocked (it's grayed out)
+* For proficiency level, I must pass all of the concepts to unlock the next proficiency level
