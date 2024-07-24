@@ -9,7 +9,17 @@ As a user on the index page, I should be able to:
   * "Select your language" should alternate between the different available languages
 * Be directed to the User Registration page
 * See "Already a user? Log in" with a link to log in
-  * When I log in, I will be redirected to the main dashboard
+
+***
+
+### Login Modal
+
+When I click on "Log in", I should be able to:
+* Enter my username or email
+* Enter my password
+* If either is wrong, it will say "Invalid credentials" (rather than "Your username is wrong; your password is wrong")
+* Click Log in and get redirected to the main dashboard
+* See an option to Login as Demo
 
 ***
 
@@ -34,8 +44,8 @@ Once I click on the flag, the user registration page will automatically translat
   * First Name
   * Last Name
   * Username
-  * Email
-  * Password
+  * Email (must be valid email format)
+  * Password (minimum 8 characters)
   * Confirm Password
   * Native Language (pre-selected based on the flag I selected)
 * Click "Submit" to create an account
