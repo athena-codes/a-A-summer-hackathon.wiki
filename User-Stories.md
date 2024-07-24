@@ -69,20 +69,43 @@ Once I click submit and my account is created, I can choose my proficiency level
 On the Concepts page, I should be able to:
 * See "Select a [Beginner/Intermediate/Advanced] Concept" as a header
 * See "These are the recommended concepts based on your selected proficiency level."
-* Have the option click on a concept:
+* See a progress bar(?) that tells me how close I am to:
+  * Unlocking the next concept
+  * Unlocking the next proficiency level
+* See only the concepts in my proficiency level:
   * Beginner:
-    * Alphabet
-    * Nouns
-    * Verbs
-    * Adjectives
-    * Greetings
+    * Basic Vocabulary
+    * Basic Grammar
     * Pronunciation
+    * Everyday Situations
+    * Interactive Activities
   * Intermediate
+    * Expanded Vocabulary
+    * Advanced Grammar
+    * Pronunciation
+    * Everyday Situations
+    * Interactive Activities
+    * Functional Language
   * Advanced
+    * Expanded Vocabulary
+    * Advanced Grammar
+    * Pronunciation
+    * Everyday Situations
+    * Interactive Activities
+    * Functional Language
 * See the following for each concept:
   * Name
   * Description
-* Get redirected to the Concept Flashcards page
+* See the concepts I've yet to unlock (grayed out)
+* Click on the first concept and any eligible concepts
+* Get redirected to the Topics page
+
+***
+
+### Topics
+
+On the Topics page, I should be able to:
+
 
 ***
 
