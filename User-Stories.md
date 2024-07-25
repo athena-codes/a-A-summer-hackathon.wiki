@@ -19,7 +19,7 @@ When I click on "Log in", I should be able to:
 * Enter my password
 * If either is wrong, it will say "Invalid credentials" (rather than "Your username is wrong; your password is wrong")
 * Click Log in and get redirected to the main dashboard
-* See an option to Login as Demo
+* See an option to Log in as Demo
 
 ***
 
@@ -30,9 +30,13 @@ As a logged-in user, I should be able to:
   * Profile
   * Concepts
   * Log Out
-* See my current progress
+* See my current progress to:
+  * Proficiency Level
+  * Concepts
+  * Topics
+* See my earned pages
 * Page where I left off in my last study session
-* Review previously passed concepts
+* Review previously passed concepts and topics
 
 ***
 
@@ -70,23 +74,23 @@ On the Concepts page, I should be able to:
 * See "Select a [Beginner/Intermediate/Advanced] Concept" as a header
 * See "These are the recommended concepts based on your selected proficiency level."
 * See a progress bar(?) that tells me how close I am to:
-  * Unlocking the next concept
-  * Unlocking the next proficiency level
+  * Unlocking the next concept (passing 80% of the topics in the current concept)
+  * Unlocking the next proficiency level (passing 100% of the concepts)
 * See only the concepts in my proficiency level:
-  * Beginner:
+  * **Beginner:**
     * Basic Vocabulary
     * Basic Grammar
     * Pronunciation
     * Everyday Situations
     * Interactive Activities
-  * Intermediate
+  * **Intermediate:**
     * Expanded Vocabulary
     * Advanced Grammar
     * Pronunciation
     * Everyday Situations
     * Interactive Activities
     * Functional Language
-  * Advanced
+  * **Advanced:**
     * Expanded Vocabulary
     * Advanced Grammar
     * Pronunciation
@@ -233,6 +237,3 @@ For each topic deck, I should be able to:
 * Come back to where I left off if I close the deck during a session (including closing the tab)
 
 ***
-
-
-* For proficiency level, I must pass all of the concepts to unlock the next proficiency level
