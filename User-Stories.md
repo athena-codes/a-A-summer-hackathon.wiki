@@ -1,5 +1,3 @@
-## SETUP
-
 ### Index Page
 
 As a user on the index page, I should be able to:
