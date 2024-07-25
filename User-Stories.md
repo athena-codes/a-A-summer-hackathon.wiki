@@ -25,14 +25,14 @@ When I click on "Log in", I should be able to:
 
 As a logged-in user, I should be able to:
 * See a navigation that links to:
-  * Profile
+  * Profile(?)
   * Concepts
   * Log Out
 * See my current progress to:
   * Proficiency Level
   * Concepts
   * Topics
-* See my earned pages
+* See my earned badges
 * Page where I left off in my last study session
 * Review previously passed concepts and topics
 
@@ -197,7 +197,7 @@ On the Topics page, I should be able to:
       * **Academic Contexts:** Academic writing, understanding lectures, note-taking.
       * **Debates and Discussions:** Expressing complex ideas, arguing a point, counterarguments.
       * **Advanced Social Situations:** Subtle nuances in social interactions, small talk.
-    * Interactive Activities
+    * **Interactive Activities**
       * **Listening Comprehension:** Advanced podcasts, lectures, TED Talks, news reports.
       * **Speaking Practice:** Advanced role-plays, presentations, public speaking.
       * **Reading Comprehension:** Academic papers, literature, editorials.
