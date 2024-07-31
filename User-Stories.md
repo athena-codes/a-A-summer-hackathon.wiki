@@ -228,6 +228,7 @@ For each topic deck, I should be able to:
 * See the following if I chose the wrong answer:
   * An X telling me I was incorrect
   * I see the correct answer
+* See my score when I finish a deck
 * See a badge when I pass the topic (by going through the deck a minimum of 3x, each passing at least 80%)
 * See the option to generate more cards if I want to continue practicing
 * See the deck of cards I've answered previously
