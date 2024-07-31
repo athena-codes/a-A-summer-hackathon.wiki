@@ -21,7 +21,7 @@ When I click on "Log in", I should be able to:
 
 ***
 
-### Main Dashboard/Home ----> NEEDS MORE TWEAKING
+### Main Dashboard/Home
 
 As a logged-in user, I should be able to:
 * See a navigation that links to:
@@ -218,19 +218,19 @@ On the Topics page, I should be able to:
 For each topic deck, I should be able to:
 * See "[Topic] Deck"
 * See a progress bar(?) that tells me how close I am to:
-  * Passing this topic (by answering at least 80% of the questions correctly)
+  * Passing this topic (by answering at least 80% of the questions correctly 3x)
 * Go through a deck of 10 flashcards with each displaying an AI-generated question within the topic
-* See options to choose an answer
+  * I never receive the see the same questions/flashcards as I go through the deck
+* See options to select an answer 
 * See the flashcard turn over, telling me whether my answer was correct
 * See the following if I chose the correct answer:
   * A checkmark telling me I was correct
-  * The card goes to a separate "correct" deck (I won't see this card again unless I want to re-review)
 * See the following if I chose the wrong answer:
   * An X telling me I was incorrect
-  * The card goes to the back of the deck so that I have to answer it again until I get it correct
-* See the option to review if I've already passed this topic, which goes through the same flow as the above
-* See a badge of some sort when I pass the topic (80% is passing)
-* See the option to click "More" once I pass, which will generate additional questions for me to practice if I choose to
+  * I see the correct answer
+* See a badge when I pass the topic (by going through the deck a minimum of 3x, each passing at least 80%)
+* See the option to generate more cards if I want to continue practicing
+* See the deck of cards I've answered previously
 * Close the deck and be redirected to the Topics page
 * Come back to where I left off if I close the deck during a session (including closing the tab)
 
