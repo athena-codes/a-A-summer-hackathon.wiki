@@ -236,6 +236,7 @@ For each topic deck, I should be able to:
 * See a badge when I pass the topic (by going through the deck a minimum of 3x, each passing at least 80%)
 * See the option to generate more cards if I want to continue practicing
 * See the deck of cards I've answered previously
+    * See the option to retry the deck (this would NOT count towards the number of passes)
 * Close the deck and be redirected to the Topics page
 * Come back to where I left off if I close the deck during a session (including closing the tab)
 
