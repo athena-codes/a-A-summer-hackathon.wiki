@@ -222,7 +222,11 @@ For each topic deck, I should be able to:
 * Go through a deck of 10 flashcards with each displaying an AI-generated question within the topic
   * I never receive the see the same questions/flashcards as I go through the deck
 * See options to select an answer 
-* See the flashcard turn over, telling me whether my answer was correct
+* See the flashcard turn over:
+  * Telling me whether my answer was correct
+  * Providing me with an explanation of the correct answer
+  * Providing with a button that says "Next Card" so I can move onto the next card when I'm ready
+    * On the last card of the deck, the button changes to "See My Score"
 * See the following if I chose the correct answer:
   * A checkmark telling me I was correct
 * See the following if I chose the wrong answer:
