@@ -109,7 +109,7 @@ On the Concepts page, I should be able to:
 On the Topics page, I should be able to:
 * See "Select a [Concept] Topic"
 * See a progress bar(?) that tells me how close I am to:
-  * Unlocking the next concept
+  * Unlocking the next concept (passing 80% of the topics in the current concept)
 * See only the topics in the current concept:
   * **Beginner:**
     * **Basic Vocabulary**
