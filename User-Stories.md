@@ -104,7 +104,7 @@ On the Concepts page, I should be able to:
 
 ***
 
-### Topics:
+### Topics
 
 On the Topics page, I should be able to:
 * See "Select a [Concept] Topic"
@@ -213,7 +213,7 @@ On the Topics page, I should be able to:
 * Get redirected to the Topic Deck when I click on a topic
 ***
 
-### Topic Deck:
+### Topic Deck
 
 For each topic deck, I should be able to:
 * See "[Topic] Deck"
