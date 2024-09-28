@@ -1,1 +1,1 @@
-Welcome to the a-A-summer-hackathon wiki!
+Welcome to the Lingo.ai wiki!
